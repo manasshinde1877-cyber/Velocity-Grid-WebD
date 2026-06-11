@@ -1,0 +1,23 @@
+.schedule-page {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.race-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.race-card:hover {
+  transform: translateX(5px);
+}
+
+@media (max-width: 600px) {
+  .race-card {
+    flex-direction: column;
+    align-items: flex-start !important;
+    text-align: left;
+  }
+}

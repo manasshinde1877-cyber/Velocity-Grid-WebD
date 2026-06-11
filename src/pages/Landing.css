@@ -1,0 +1,64 @@
+.landing-page {
+  height: calc(100vh - 150px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.landing-content {
+  text-align: center;
+  z-index: 2;
+}
+
+.landing-title {
+  font-size: 5rem;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: #e93939;
+  line-height: 1;
+  margin-bottom: 30px;
+}
+
+.landing-buttons {
+  margin-top: 20px;
+}
+
+.btn-outline {
+  text-decoration: none;
+  color: #e93939;
+  border: 3px solid #e93939;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  background: transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(233, 57, 57, 0.4);
+}
+
+.btn-outline:hover {
+  background-color: #e93939;
+  color: white;
+  box-shadow: 0 0 25px rgba(233, 57, 57, 0.8);
+}
+
+.landing-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin-top: 50px;
+}
+
+.landing-car {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+@media (max-width: 768px) {
+  .landing-title {
+    font-size: 3.5rem;
+  }
+}

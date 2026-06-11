@@ -1,0 +1,13 @@
+com\velocitygrid\registration\model\ShopOrder.class
+com\velocitygrid\registration\security\CustomUserDetailsService.class
+com\velocitygrid\registration\repository\UserRepository.class
+com\velocitygrid\registration\config\SecurityConfig.class
+com\velocitygrid\registration\controller\OrderController.class
+com\velocitygrid\registration\security\JwtAuthenticationFilter.class
+com\velocitygrid\registration\model\User.class
+com\velocitygrid\registration\repository\OrderRepository.class
+com\velocitygrid\registration\controller\NewsController.class
+com\velocitygrid\registration\RegistrationApplication.class
+com\velocitygrid\registration\controller\NewsController$1.class
+com\velocitygrid\registration\security\JwtUtil.class
+com\velocitygrid\registration\controller\UserController.class

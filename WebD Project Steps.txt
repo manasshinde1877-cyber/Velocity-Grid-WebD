@@ -1,0 +1,35 @@
+Our website is a comprehensive platform dedicated to Formula 1. It provides users with F1-related news, features official merchandise, race schedules, global rankings, and more.
+http://3.84.174.123/ this is the link to website
+
+Previously, our team built a simple website using standard HTML, CSS, and JS. Over time, we added more features to make it highly usable, such as a Shopping page, a News section, an improved Explore page, interactive tables, and a Registration form. To take the project to the next level, we integrated the React framework to convert our website into a Single Page Application (SPA), giving the website a smooth, consistent, and fast user experience.
+
+For this final phase, we added a backend database to securely store the name, email address, and gender of our registered users. We also successfully deployed the entire application to the internet using AWS cloud services.
+
+STEPS:
+
+1. First of all, we build the backend using springboot.
+2. We used MySQL as our relational database to store the user registration data.
+3. Initially, our React website and Spring Boot backend had to be started separately, which caused routing issues. We solved this by integrating Nginx. Nginx automatically routes frontend requests to the backend API. (we faced many errors during this... we solved it using solutions available on web.. we understood some problems, but some were pretty complicated to understand).
+4. One of the member then claimed free credits from AWS, created EC2 instance, got .pem key, and shared the IP with the team. (as ip is used for url, and also for remotely controlling cloud terminal). After doing this, we installed Java 17, MySQL Server, and Nginx using remote terminal.
+5. Then we created "build" file using "npm run build". We also used Maven to compile our Spring Boot project into an executable .jar file in vs code.
+6. We uploaded these compiled files from our local computers directly to the AWS remote server using the scp (Secure Copy) command in our terminal.
+7. Then we remotely started backend using
+"java -jar backend-0.0.1-SNAPSHOT.jar"
+but the issue we faced was that the backend used to shut down the moment i turned off the terminal window, or shut down the laptop..
+So we used
+"nohup java -jar backend-0.0.1-SNAPSHOT.jar > application.log 2>&1 &"
+which ensured that the backend would keep running until it crashes or is manually closed my the owner.
+8. We faced one more issue... The images were not loading in the webpage... So we tried solving this problem, and it turns out that it was Linux file permission issue. So we changed the permission using "chmod", and then the images were visible.
+
+
+So, this is a full-stack application. When a user visits the site, Nginx serves our compiled React frontend. When the user fills out the registration form and clicks submit, React sends an HTTP POST request to /api/register. Nginx catches this /api/ request and reverse-proxies it to our Spring Boot backend running on port 8080. Spring Boot receives the JSON payload, converts it into a Java object, and uses Spring Data JPA to securely save that information into our MySQL database."
+
+the remote terminal can be accessed only when user has .pem key on his local device.
+On my device,
+ssh -i "C:\Users\Manas\Downloads\my-aws-key.pem" ubuntu@3.84.174.123
+opens the remote terminal.
+mysql -u root -p
+opens MySQL on remote terminal.
+USE registration_db;
+SELECT * FROM site_users;
+gives list of applicants who registered in the form.

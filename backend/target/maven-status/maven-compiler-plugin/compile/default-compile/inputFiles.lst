@@ -1,0 +1,12 @@
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\security\CustomUserDetailsService.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\repository\UserRepository.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\config\SecurityConfig.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\model\ShopOrder.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\RegistrationApplication.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\controller\UserController.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\security\JwtAuthenticationFilter.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\model\User.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\repository\OrderRepository.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\security\JwtUtil.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\controller\OrderController.java
+C:\My Stuff\assignment\WDA Project\WDA React App\backend\src\main\java\com\velocitygrid\registration\controller\NewsController.java
